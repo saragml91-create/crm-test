@@ -1,0 +1,5 @@
+{
+  "name": "crm-test",
+  "description": "An application for sales representatives to log, track, and report their daily visits to clients. It includes a dashboard with statistics and charts for visit analysis.",
+  "requestFramePermissions": []
+}
